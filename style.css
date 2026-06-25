@@ -1,0 +1,172 @@
+/* ===========================
+   GLOBAL STYLES + VARIABLES
+=========================== */
+
+:root {
+    /* Custom color palette */
+    --primary: #1a73e8;
+    --dark-bg: #111;
+    --dark-text: #f1f1f1;
+    --light-bg: #ffffff;
+    --light-text: #222;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: #111;
+    color: #f1f1f1;
+    transition: 0.3s ease;
+}
+
+/* Dark mode */
+body.dark {
+    background: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background: var(--light-bg);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+body.dark .navbar {
+    background: #161616;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--light-text);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+body.dark .nav-links a {
+    color: var(--dark-text);
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Mobile button */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero {
+    height: 60vh;
+    background: url('images/hero.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 6%;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.hero .btn {
+    padding: 12px 25px;
+    background: var(--primary);
+    color: white;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ===========================
+   LATEST POSTS GRID
+=========================== */
+
+.latest-section {
+    padding: 50px 6%;
+}
+
+.post-grid {
+    margin-top: 25px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+}
+
+.post-card {
+    background: var(--light-bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+body.dark .post-card {
+    background: #1e1e1e;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.post-card h3 {
+    margin: 12px 0 6px;
+}
+
+.post-card .read-more {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+    padding: 25px;
+    text-align: center;
+    background: var(--light-bg);
+    margin-top: 40px;
+}
+
+body.dark .footer {
+    background: #161616;
+}

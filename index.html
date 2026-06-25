@@ -1,0 +1,86 @@
+<!-- Homepage: Professional Blog -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyBlog - Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">MyBlog</div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="menu-btn">☰</button>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- Dark Mode Toggle -->
+            <button id="theme-toggle" class="theme-toggle">Dark Mode</button>
+        </nav>
+    </header>
+
+    <!-- HERO / FEATURED POST -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to MyBlog</h1>
+            <p>Your daily source for fresh stories, insights, and ideas.</p>
+            <a href="blog.html" class="btn">Start Reading</a>
+        </div>
+    </section>
+
+    <!-- LATEST POSTS GRID -->
+    <section class="latest-section">
+        <h2>Latest Posts</h2>
+
+        <div class="post-grid">
+            <!-- Example Card 1 -->
+            <article class="post-card">
+                <img src="image/Creative.jpg" alt="Post image" />
+                <h3>How to Stay Creative Every Day</h3>
+                <p>Simple habits that help you think clearly and stay inspired.</p>
+                <a href="post.html" class="read-more">Read More</a>
+            </article>
+
+            <!-- Example Card 2 -->
+            <article class="post-card">
+                <img src="image/Tech.jpg" alt="Post image" />
+                <h3>5 Tech Trends You Should Know</h3>
+                <p>A quick breakdown of the most important updates in tech.</p>
+                <a href="post.html" class="read-more">Read More</a>
+            </article>
+
+            <!-- Example Card 3 -->
+            <article class="post-card">
+                <img src="image/Habits.jpg" alt="Post image" />
+                <h3>How to Build Better Habits in 2025</h3>
+                <p>Small steps that lead to long-term growth and success.</p>
+                <a href="post.html" class="read-more">Read More</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 MyBlog. All rights reserved.</p>
+        <p>Powered by HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>

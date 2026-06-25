@@ -1,0 +1,84 @@
+<!-- BLOG LISTING PAGE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - MyBlog</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Blog Stylesheet -->
+    <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+    <!-- The button triggers the browser's native back action -->
+<button class="back-btn" onclick="history.back()">
+  <span class="arrow">&larr;</span>
+</button>
+
+    <!-- PAGE HEADER / NAVBAR -->
+    <header class="blog-header">
+        <h1>Latest Articles</h1>
+        <p>Fresh stories, news, and ideas curated for you.</p>
+    </header>
+
+    <!-- BLOG GRID SECTION -->
+    <section class="blog-container">
+
+        <!-- Single Blog Card -->
+        <article class="blog-card">
+            <img src="image/Lifestyle.jpg" alt="Blog image" />
+
+            <div class="blog-content">
+                <span class="category">Lifestyle</span>
+                <h2><a href="post.html">How to Stay Creative Every Day</a></h2>
+
+                <p>Simple habits that help sharpen your thinking and keep your creativity flowing.</p>
+
+                <a href="post.html" class="read-more">Read More</a>
+            </div>
+        </article>
+
+        <!-- Repeatable Blog Card -->
+        <article class="blog-card">
+            <img src="image/Technology.jpg" alt="Blog image" />
+
+            <div class="blog-content">
+                <span class="category">Technology</span>
+                <h2><a href="post.html">5 Tech Trends You Should Know</a></h2>
+
+                <p>A quick breakdown of what’s shaping the digital world this year.</p>
+
+                <a href="post.html" class="read-more">Read More</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="image/SelfGrowth.jpg" alt="Blog image" />
+
+            <div class="blog-content">
+                <span class="category">Self Growth</span>
+                <h2><a href="post.html">Habit Building: Small Steps That Work</a></h2>
+
+                <p>Learn how to shape your daily routine to improve focus and performance.</p>
+
+                <a href="post.html" class="read-more">Read More</a>
+            </div>
+        </article>
+
+        <!-- Add more cards as needed -->
+
+    </section>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+        <a href="#" class="page-btn active">1</a>
+        <a href="#" class="page-btn">2</a>
+        <a href="#" class="page-btn">3</a>
+        <a href="#" class="page-btn">Next →</a>
+    </div>
+
+</body>
+</html>

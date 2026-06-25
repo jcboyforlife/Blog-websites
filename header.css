@@ -1,0 +1,85 @@
+/* SHARED NAVBAR STYLING FOR ALL PAGES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    background: #111;   /* uniform color */
+    color: white;
+}
+
+/* Navigation list */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Links */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Mobile menu button (we'll use later for JS) */
+.menu-btn {
+    display: none; /* hidden until mobile */
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+}
+
+/* ------------------------------------------
+   DARK MODE TOGGLE BUTTON
+------------------------------------------- */
+
+.dark-toggle {
+    background: none;
+    border: 1px solid #fff;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Button hover */
+.dark-toggle:hover {
+    opacity: 0.8;
+}
+
+/* Smooth transition when switching themes */
+body {
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+/* Mobile responsiveness for navbar */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* hidden until menu button clicked */
+        flex-direction: column;
+        background: #111;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .menu-btn {
+        display: block; 
+    }
+}
